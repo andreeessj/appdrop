@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC
+ "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>AppDrop</vendor>
+  <vendor_url>https://github.com/appdrop/appdrop</vendor_url>
+  <action id="io.github.appdrop.AppDrop.pkexec.helper">
+    <description>Instalar o desinstalar paquetes Debian y actualizar el sistema con APT</description>
+    <message>AppDrop requiere autorización de administrador para gestionar paquetes del sistema con APT.</message>
+    <icon_name>io.github.appdrop.AppDrop</icon_name>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/local/libexec/appdrop-helper.sh</annotate>
+    <annotate key="org.freedesktop.policykit.exec.allow_gui">true</annotate>
+  </action>
+</policyconfig>

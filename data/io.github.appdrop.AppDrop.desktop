@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=AppDrop
+GenericName=Instalador Universal de Aplicaciones
+Comment=Instala paquetes descargados, desinstálalos limpiamente y actualiza tu sistema
+Exec=appdrop %f
+Icon=io.github.appdrop.AppDrop
+Terminal=false
+Categories=System;Utility;PackageManager;
+MimeType=application/vnd.appimage;application/x-iso9660-appimage;application/x-compressed-tar;application/gzip;application/x-xz-compressed-tar;application/zip;application/vnd.debian.binary-package;
+Keywords=installer;instalador;appimage;deb;apt;paquetes;actualizaciones;
+StartupNotify=true
+StartupWMClass=io.github.appdrop.AppDrop

@@ -1,0 +1,329 @@
+/* AppDrop — Hoja de estilos GNOME / Libadwaita (claro y oscuro) */
+
+/* === Marca y cabecera === */
+.brand-version {
+    background-color: alpha(#3584e4, 0.14);
+    color: #1c71d8;
+    border-radius: 999px;
+    padding: 2px 8px;
+    font-size: 0.72em;
+    font-weight: 700;
+}
+
+.appdrop-dark .brand-version {
+    background-color: alpha(#62a0ea, 0.18);
+    color: #99c1f1;
+}
+
+/* === Botón primario en azul GNOME moderno === */
+button.appdrop-primary-btn {
+    background-image: none;
+    background-color: #3584e4;
+    color: #ffffff;
+    border-radius: 999px;
+    padding: 8px 18px;
+    font-weight: 600;
+    border: 1px solid alpha(#1c71d8, 0.25);
+    box-shadow: 0 2px 6px alpha(#3584e4, 0.24);
+    transition: background-color 140ms ease, box-shadow 140ms ease;
+}
+
+button.appdrop-primary-btn:hover {
+    background-color: #1c71d8;
+    box-shadow: 0 3px 10px alpha(#3584e4, 0.34);
+}
+
+button.appdrop-primary-btn:active {
+    background-color: #1a5fb4;
+}
+
+button.appdrop-primary-btn:disabled {
+    background-color: alpha(#3584e4, 0.38);
+    color: alpha(#ffffff, 0.75);
+    box-shadow: none;
+}
+
+/* === Barras de progreso estilizadas === */
+progressbar trough {
+    min-height: 8px;
+    border-radius: 999px;
+    background-color: alpha(@window_fg_color, 0.10);
+}
+
+progressbar progress {
+    min-height: 8px;
+    border-radius: 999px;
+    background-image: none;
+    background-color: #3584e4;
+}
+
+.appdrop-dark progressbar progress {
+    background-color: #62a0ea;
+}
+
+/* === Tarjetas modernas === */
+.appdrop-card {
+    background-color: @card_bg_color;
+    border-radius: 14px;
+    padding: 18px 20px;
+    border: 1px solid alpha(@window_fg_color, 0.08);
+    box-shadow: 0 1px 3px alpha(#000000, 0.06);
+}
+
+.appdrop-dark .appdrop-card {
+    border-color: alpha(#ffffff, 0.09);
+    box-shadow: 0 1px 4px alpha(#000000, 0.28);
+}
+
+.appdrop-card.update-hero-card {
+    padding: 20px 24px;
+}
+
+/* === Dropzone Hero === */
+.dropzone {
+    background-color: alpha(#3584e4, 0.04);
+    border: 2px dashed alpha(@window_fg_color, 0.22);
+    border-radius: 18px;
+    padding: 36px 24px;
+    transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.appdrop-dark .dropzone {
+    background-color: alpha(#62a0ea, 0.05);
+    border-color: alpha(#ffffff, 0.20);
+}
+
+.dropzone-active {
+    background-color: alpha(#3584e4, 0.14);
+    border: 2px solid #3584e4;
+    box-shadow: 0 0 0 4px alpha(#3584e4, 0.14);
+}
+
+.appdrop-dark .dropzone-active {
+    background-color: alpha(#62a0ea, 0.16);
+    border-color: #62a0ea;
+    box-shadow: 0 0 0 4px alpha(#62a0ea, 0.16);
+}
+
+/* === Contenedor de ícono hero === */
+.hero-icon-badge {
+    min-width: 68px;
+    min-height: 68px;
+    border-radius: 20px;
+    background-color: alpha(#3584e4, 0.14);
+    color: #1c71d8;
+}
+
+.appdrop-dark .hero-icon-badge {
+    background-color: alpha(#62a0ea, 0.18);
+    color: #62a0ea;
+}
+
+.hero-icon-ok {
+    background-color: alpha(#2ec27e, 0.16);
+    color: #1b8553;
+}
+
+.appdrop-dark .hero-icon-ok {
+    background-color: alpha(#2ec27e, 0.20);
+    color: #57e389;
+}
+
+.hero-icon-update {
+    background-color: alpha(#3584e4, 0.16);
+    color: #1c71d8;
+}
+
+.appdrop-dark .hero-icon-update {
+    background-color: alpha(#62a0ea, 0.20);
+    color: #62a0ea;
+}
+
+/* === Chips de formatos en dropzone === */
+.format-chip {
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 0.80em;
+    font-weight: 600;
+    font-family: monospace;
+    color: alpha(@window_fg_color, 0.78);
+    background-color: alpha(@window_fg_color, 0.05);
+    border: 1px solid alpha(@window_fg_color, 0.12);
+}
+
+/* === Marco de ícono para filas y cabecera de análisis === */
+.app-icon-frame {
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: 10px;
+    background-color: alpha(@window_fg_color, 0.06);
+    border: 1px solid alpha(@window_fg_color, 0.08);
+}
+
+.appdrop-dark .app-icon-frame {
+    background-color: alpha(#ffffff, 0.07);
+    border-color: alpha(#ffffff, 0.10);
+}
+
+/* === Badges de color por formato === */
+.format-badge {
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-size: 0.76em;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.badge-appimage {
+    background-color: alpha(#9141ac, 0.18);
+    color: #813d9c;
+}
+
+.appdrop-dark .badge-appimage {
+    color: #dc8add;
+}
+
+.badge-archive {
+    background-color: alpha(#e5a50a, 0.20);
+    color: #b55d00;
+}
+
+.appdrop-dark .badge-archive {
+    color: #f6d32d;
+}
+
+.badge-deb {
+    background-color: alpha(#3584e4, 0.18);
+    color: #1c71d8;
+}
+
+.appdrop-dark .badge-deb {
+    color: #62a0ea;
+}
+
+.badge-script {
+    background-color: alpha(#e01b24, 0.18);
+    color: #c01c28;
+}
+
+.appdrop-dark .badge-script {
+    color: #ff7b63;
+}
+
+.badge-unknown {
+    background-color: alpha(@window_fg_color, 0.10);
+    color: alpha(@window_fg_color, 0.75);
+}
+
+/* === Badges de permisos / seguridad === */
+.pill-safe {
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-size: 0.78em;
+    font-weight: 700;
+    background-color: alpha(#2ec27e, 0.18);
+    color: #1b8553;
+}
+
+.appdrop-dark .pill-safe {
+    color: #57e389;
+}
+
+.pill-admin {
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-size: 0.78em;
+    font-weight: 700;
+    background-color: alpha(#e5a50a, 0.20);
+    color: #9c5600;
+}
+
+.appdrop-dark .pill-admin {
+    color: #f8e45c;
+}
+
+.pill-danger {
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-size: 0.78em;
+    font-weight: 700;
+    background-color: alpha(#e01b24, 0.18);
+    color: #c01c28;
+}
+
+.appdrop-dark .pill-danger {
+    color: #ff7b63;
+}
+
+/* === Banner de advertencia para scripts === */
+.security-banner {
+    border-radius: 12px;
+    border: 1px solid alpha(#e01b24, 0.45);
+    background-color: alpha(#e01b24, 0.10);
+    padding: 14px 16px;
+}
+
+.security-banner-icon {
+    color: #c01c28;
+}
+
+.appdrop-dark .security-banner-icon {
+    color: #ff7b63;
+}
+
+/* === Consola técnica oscura === */
+.terminal-box {
+    background-color: #16181d;
+    border-radius: 10px;
+    border: 1px solid alpha(@window_fg_color, 0.14);
+    padding: 2px;
+}
+
+.terminal-box textview,
+.terminal-box textview text {
+    background-color: #16181d;
+    color: #d8dee9;
+    font-family: monospace;
+    font-size: 0.88em;
+}
+
+.terminal-box textview {
+    padding: 12px;
+}
+
+/* === Píldoras de versión en APT === */
+.version-old {
+    font-family: monospace;
+    font-size: 0.80em;
+    padding: 2px 7px;
+    border-radius: 6px;
+    background-color: alpha(@window_fg_color, 0.08);
+    color: alpha(@window_fg_color, 0.75);
+}
+
+.version-new {
+    font-family: monospace;
+    font-size: 0.80em;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 6px;
+    background-color: alpha(#2ec27e, 0.18);
+    color: #1b8553;
+}
+
+.appdrop-dark .version-new {
+    color: #57e389;
+}
+
+/* === Botones de filtro en Mis Apps === */
+button.filter-pill:checked {
+    background-image: none;
+    background-color: #3584e4;
+    color: #ffffff;
+    border-color: #1c71d8;
+}
+
+.appdrop-dark button.filter-pill:checked {
+    background-color: #3584e4;
+    color: #ffffff;
+}
